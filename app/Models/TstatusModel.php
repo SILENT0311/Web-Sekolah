@@ -9,7 +9,7 @@ class TstatusModel extends Model
   protected $table = 'status_pegawai';
   protected $primaryKey = "nip";
   protected $useAutoIncrement = false;
-  protected $allowedFields = ['status_asn', 'status_pegawai', 'instansi', 'nip', 'tgl_cpns', 'tgl_pns', 'sk_golongan', 'gapok'];
+  protected $allowedFields = ['nip', 'status_asn', 'status_pegawai', 'instansi', 'tgl_cpns', 'tgl_pns', 'sk_golongan', 'gapok'];
   public function getstatus($nip = false)
   {
     if ($nip == false) {
