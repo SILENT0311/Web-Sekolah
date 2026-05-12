@@ -18,12 +18,4 @@ class TbiodataModel extends Model
     return $this->where(['nip' =>
     $nip])->first();
   }
-  // public function ljadwal()
-  // {
-  //   $query = $this->db->table('biodata')
-  //     ->join('jadwal_mengajar', 'biodata.id_nama=jadwal_mengajar.id_nama')
-  //     ->get();
-
-  //   return $query;
-  // }
 }
